@@ -1,2 +1,2 @@
 # DataCreator
-An easy to use GUI for ArmyCreator data files
+An easy to use GUI for ArmyCreator datafiles
